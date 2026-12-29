@@ -1,5 +1,7 @@
 # BiblioQ
 
+> **Early prototype.** Check the generated SQL and results before relying on them.
+
 BiblioQ imports Web of Science (WoS) plain-text exports into a deduplicated
 SQLite database and lets you ask analytical questions in plain English. The
 app displays the generated SQL and its results.
