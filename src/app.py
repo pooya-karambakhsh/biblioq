@@ -44,7 +44,7 @@ def get_ai_settings() -> tuple[str, str | None, str]:
         "AI provider",
         ["Google Gemini", "OpenAI", "Custom OpenAI-compatible"],
     )
-   key_env = {
+    key_env = {
         "Google Gemini": "GEMINI_API_KEY",
         "OpenAI": "OPENAI_API_KEY",
     }.get(provider)
