@@ -44,10 +44,15 @@ def get_ai_settings() -> tuple[str, str | None, str]:
         "AI provider",
         ["Google Gemini", "OpenAI", "Custom OpenAI-compatible"],
     )
+   key_env = {
+        "Google Gemini": "GEMINI_API_KEY",
+        "OpenAI": "OPENAI_API_KEY",
+    }.get(provider)
     api_key = st.sidebar.text_input(
         "AI API key",
-        value=os.getenv("OPENAI_API_KEY") or os.getenv("GEMINI_API_KEY") or "",
+        value=os.getenv(key_env, "") if key_env else "",
         type="password",
+        key=f"api_key_{provider}",
     )
 
     if provider == "Google Gemini":

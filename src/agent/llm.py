@@ -141,9 +141,7 @@ def extract_sql(content: str | None) -> str:
     reraise=True,
 )
 def _complete(client: OpenAI, model: str, messages: list[dict[str, str]]) -> Any:
-    return client.chat.completions.create(
-        model=model, messages=messages, temperature=0
-    )
+    return client.chat.completions.create(model=model, messages=messages)
 
 
 def generate_sql(
