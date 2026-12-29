@@ -37,7 +37,7 @@ The project accepts bibliographic exports, ingests them into a deduplicated SQLi
 - AI credentials passed directly to the client rather than written into project
 	files or process environment variables
 - Local-only launch supported by binding Streamlit to 127.0.0.1
-- Test suite: `python -m pytest` (130 passing, invented data only)
+- Test suite: `python -m pytest` (invented data only)
 
 ### Known limits
 
