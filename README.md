@@ -86,12 +86,6 @@ nothing behind. The app does not automatically import files from `data/raw/`.
   name is spelt differently, appears as two authors; two different people
   with the same full name at the same organisation are merged.
 
-### Upgrading an older database
-
-Databases built before this author rule can't be converted in place. If the
-app reports an older schema, move or rename `data/biblioq.db` (it keeps its
-query log) and re-import your exports.
-
 ## Configure AI Queries
 
 Choose Google Gemini, OpenAI, or a custom OpenAI-compatible provider in the
